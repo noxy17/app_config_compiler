@@ -1,0 +1,27 @@
+{
+  "name": "open-instruction-config-generator",
+  "version": "1.0.0",
+  "description": "Multi-stage generator that turns open product prompts into executable app configuration.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/cli.js",
+    "dev": "vite",
+    "build": "vite build",
+    "app": "npm run build && node src/web-server.js",
+    "web": "node src/web-server.js",
+    "eval": "node src/evaluate.js",
+    "test": "node test/pipeline.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite": "^8.0.10"
+  }
+}
