@@ -61,3 +61,10 @@ Every generated config includes:
 - `runtime`: simulated execution result
 
 The validator checks JSON serializability, required fields, type safety, role consistency, endpoint-to-table mappings, UI-to-API mappings, and business-rule references.
+
+
+
+
+
+
+# "start": "node src/cli.js",
